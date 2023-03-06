@@ -62,5 +62,5 @@
 </details>
 
 ## Ground Rule
-- [Commit 컨벤션](/)
+- [commit 컨벤션](https://github.com/cherry-6lossom/6lossom/wiki/%F0%9F%92%AC-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [code 컨벤션](/)
