@@ -49,7 +49,7 @@
 <summary> 🌸 정기 스프린트 회고 </summary>
 <div markdown="1">
 
-- [Term1 23/03/09 ~ 23/03/11](/)
+- [Term1 23/03/09 ~ 23/03/11](https://github.com/cherry-6lossom/6lossom/wiki/Term1-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 - [Term2 23/03/12 ~ 23/03/14](/)
 - [Term3 23/03/15 ~ 23/03/17](/)
 - [Term4 23/03/18 ~ 23/03/20](/)
