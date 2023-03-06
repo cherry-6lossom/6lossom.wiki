@@ -5,7 +5,7 @@
 ## Progress
 
 <details>
-<summary> 😊 데일리 스크럼 </summary>
+<summary> 🌱 데일리 스크럼 </summary>
 <div markdown="1">
 
 - [2023년 03월 09일](/)
@@ -32,7 +32,7 @@
 </details>
 
 <details>
-<summary> 🥰 정기 스프린트 회의 </summary>
+<summary> 🌳 정기 스프린트 회의 </summary>
 <div markdown="1">
 
 - [Term1 23/03/11](/)
@@ -47,7 +47,7 @@
 </details>
 
 <details>
-<summary> 😎 정기 스프린트 회고 </summary>
+<summary> 🌸 정기 스프린트 회고 </summary>
 <div markdown="1">
 
 - [Term1 23/03/09 ~ 23/03/11](/)
