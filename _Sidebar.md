@@ -1,6 +1,6 @@
 ## [Home](https://github.com/cherry-6lossom/6lossom/wiki)
 
-## [Product Backlog](/)
+## [Product Backlog](https://docs.google.com/spreadsheets/d/1ktn-C7HLr_e92c_8IxE6hq1ggA3orcfR0rRrxacMdkQ/edit#gid=0)
 
 ## Progress
 
