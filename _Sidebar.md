@@ -35,11 +35,11 @@
 <summary> 🌳 정기 스프린트 회의 </summary>
 <div markdown="1">
 
-- [Term1 23/03/11](https://github.com/cherry-6lossom/6lossom/wiki/Term1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
-- [Term2 23/03/14](/)
-- [Term3 23/03/17](/)
-- [Term4 23/03/20](/)
-- [Term5 23/03/23](/)
+- [Term1 23/03/12](https://github.com/cherry-6lossom/6lossom/wiki/Term1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+- [Term2 23/03/15](/)
+- [Term3 23/03/18](/)
+- [Term4 23/03/21](/)
+- [Term5 23/03/24](/)
 - [Term6 23/03/27](/)
 
 </div>
@@ -49,12 +49,12 @@
 <summary> 🌸 정기 스프린트 회고 </summary>
 <div markdown="1">
 
-- [Term1 23/03/09 ~ 23/03/11](https://github.com/cherry-6lossom/6lossom/wiki/Term1-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
-- [Term2 23/03/12 ~ 23/03/14](/)
-- [Term3 23/03/15 ~ 23/03/17](/)
-- [Term4 23/03/18 ~ 23/03/20](/)
-- [Term5 23/03/21 ~ 23/03/23](/)
-- [Term6 23/03/24 ~ 23/03/27](/)
+- [Term1 23/03/10 ~ 23/03/12](https://github.com/cherry-6lossom/6lossom/wiki/Term1-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
+- [Term2 23/03/13 ~ 23/03/15](/)
+- [Term3 23/03/16 ~ 23/03/18](/)
+- [Term4 23/03/19 ~ 23/03/21](/)
+- [Term5 23/03/22 ~ 23/03/24](/)
+- [Term6 23/03/25 ~ 23/03/27](/)
 
 </div>
 </details>
