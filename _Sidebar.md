@@ -44,7 +44,7 @@
 <div markdown="1">
 
 - [Term1 23/03/10 ~ 23/03/12](https://github.com/cherry-6lossom/6lossom/wiki/Term1-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
-- [Term2 23/03/13 ~ 23/03/15](/)
+- [Term2 23/03/13 ~ 23/03/15](https://github.com/cherry-6lossom/6lossom/wiki/Term2-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 - [Term3 23/03/16 ~ 23/03/18](/)
 - [Term4 23/03/19 ~ 23/03/21](/)
 - [Term5 23/03/22 ~ 23/03/24](/)
