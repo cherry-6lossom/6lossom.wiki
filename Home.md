@@ -23,7 +23,7 @@ Wiki에서는 그라운드 룰 및 스프린트 과정을 기록합니다.
 ||||1|2|3|4|
 |5|6|7|8|[9](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-03%EC%9B%94-09%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[10](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-03%EC%9B%94-10%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|11|
 |12|[13](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-03%EC%9B%94-13%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[14](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-03%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[15](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-03%EC%9B%94-15%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[16](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-03%EC%9B%94-16%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[17](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-03%EC%9B%94-17%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|18|
-|19|20|21|22|23|24|25|
+|19|[20](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-03%EC%9B%94-20%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|21|22|23|24|25|
 |26|27|28|29|30|31||
     
     
