@@ -20,5 +20,6 @@
 - 정용우
     - 메세지 조회 관련 컴포넌트(messageList, messageItem, messageDetail) UI 작업 및 기능 구현 시작
         - UI 작업 완료
-        - messageList, messageDetail 컴포넌트 on/off 기능 구현
-        - messageList 컴포넌트 on/off 애니메이션 기능 구현
+        - messageList, messageDetail 컴포넌트 on/off 기능 구현 완료
+        - messageList 컴포넌트 on/off 애니메이션 기능 구현 완료
+        - messageList 컴포넌트 무한스크롤 기능 구현 중 
