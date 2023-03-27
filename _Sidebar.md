@@ -48,7 +48,7 @@
 - [Term3 23/03/16 ~ 23/03/18](https://github.com/cherry-6lossom/6lossom/wiki/Term3-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 - [Term4 23/03/19 ~ 23/03/21](https://github.com/cherry-6lossom/6lossom/wiki/Term4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 - [Term5 23/03/22 ~ 23/03/24](https://github.com/cherry-6lossom/6lossom/wiki/Term5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
-- [Term6 23/03/25 ~ 23/03/27](/)
+- [Term6 23/03/25 ~ 23/03/27](https://github.com/cherry-6lossom/6lossom/wiki/Term6-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 
 </div>
 </details>
