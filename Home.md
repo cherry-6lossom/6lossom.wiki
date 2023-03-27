@@ -1,14 +1,11 @@
 🌸 6lossom의 Wiki에 오신 것을 환영합니다 🌸   
+
 Wiki에서는 그라운드 룰 및 스프린트 과정을 기록합니다.
 
 ## 팀 구성원   
-|||
-|:---:|:---:|
-|||
-   
-||||
-|:---:|:---:|:---:|
-||||
+|![cat](https://user-images.githubusercontent.com/48400229/227978664-d8dc651f-ae44-401f-904c-e5bd1397444a.png)|![tiger](https://user-images.githubusercontent.com/48400229/227978801-dec1461f-a2c3-442d-87a1-de0ad975b049.png)|![hyena](https://user-images.githubusercontent.com/48400229/227978817-c5578094-2391-499c-a2bd-ba28212c32ff.png)|![hyena](https://user-images.githubusercontent.com/48400229/227978817-c5578094-2391-499c-a2bd-ba28212c32ff.png)|
+|:---:|:---:|:---:|:---:|
+|[정용우(리더)](https://github.com/qpsqps123)|[신선영](https://github.com/SSY1203)|[이승언](https://github.com/Eonii2)|[김세원](https://github.com/KMSWN)|
 
 ## 공지사항
  - 매일 아침 9시에 데일리 스크럼 회의 진행
