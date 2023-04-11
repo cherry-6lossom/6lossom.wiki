@@ -6,11 +6,11 @@
 
 <details>
 <summary> 🌱 데일리 스크럼 </summary>
-<div markdown="1">   
-
+<div markdown="1">
+<br>
   <details>
   <summary>3월</summary>
-  <div markdown="2">   
+  <div markdown="1">   
 
   - [2023년 03월 09일](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-03%EC%9B%94-09%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
   - [2023년 03월 10일](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-03%EC%9B%94-10%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
@@ -31,7 +31,7 @@
 
   <details>
   <summary>4월</summary>
-  <div markdown="2">   
+  <div markdown="1">   
 
   - [2023년 04월 05일](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-05%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
   - [2023년 04월 06일](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-06%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
