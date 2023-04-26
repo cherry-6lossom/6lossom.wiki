@@ -33,19 +33,12 @@ Wiki에서는 그라운드 룰 및 스프린트 과정을 기록합니다.
 |30|||||||
     
 ## 정기 스프린트 회의
-|Term1|Term2|Term3|Term4|Term5|Term6|
-|:---:|:---:|:---:|:---:|:---:|:---:|
-|[23.03.10. ~ 23.03.12.](https://github.com/cherry-6lossom/6lossom/wiki/Term1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[23.03.13. ~ 23.03.15.](https://github.com/cherry-6lossom/6lossom/wiki/Term2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[23.03.16. ~ 23.03.18.](https://github.com/cherry-6lossom/6lossom/wiki/Term3-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[23.03.19. ~ 23.03.21.](https://github.com/cherry-6lossom/6lossom/wiki/Term4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[23.03.22. ~ 23.03.24.](https://github.com/cherry-6lossom/6lossom/wiki/Term5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[23.03.25. ~ 23.03.27.](https://github.com/cherry-6lossom/6lossom/wiki/Term6-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|
+|Term1|Term2|Term3|Term4|Term5|Term6|Term7|Term8|Term9|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|[23.03.10. ~ 23.03.12.](https://github.com/cherry-6lossom/6lossom/wiki/Term1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[23.03.13. ~ 23.03.15.](https://github.com/cherry-6lossom/6lossom/wiki/Term2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[23.03.16. ~ 23.03.18.](https://github.com/cherry-6lossom/6lossom/wiki/Term3-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[23.03.19. ~ 23.03.21.](https://github.com/cherry-6lossom/6lossom/wiki/Term4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[23.03.22. ~ 23.03.24.](https://github.com/cherry-6lossom/6lossom/wiki/Term5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[23.03.25. ~ 23.03.27.](https://github.com/cherry-6lossom/6lossom/wiki/Term6-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[23.04.05. ~ 23.04.12.](https://github.com/cherry-6lossom/6lossom/wiki/Term7-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[23.04.13. ~ 23.04.19.]()|[23.04.20. ~ 23.04.26.]()|
 
-|Term7|
-|:---:|
-|[23.04.05. ~ 23.04.12.](https://github.com/cherry-6lossom/6lossom/wiki/Term7-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|
 
 ## 정기 스프린트 회고   
-|Term1|Term2|Term3|Term4|Term5|Term6|
-|:---:|:---:|:---:|:---:|:---:|:---:|
-|[23.03.12.](https://github.com/cherry-6lossom/6lossom/wiki/Term1-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[23.03.15.](https://github.com/cherry-6lossom/6lossom/wiki/Term2-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[23.03.18.](https://github.com/cherry-6lossom/6lossom/wiki/Term3-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[23.03.21.](https://github.com/cherry-6lossom/6lossom/wiki/Term4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[23.03.24.](https://github.com/cherry-6lossom/6lossom/wiki/Term5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[23.03.27.](https://github.com/cherry-6lossom/6lossom/wiki/Term6-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|
-
-|Term7|
-|:---:|
-|[23.04.12.](https://github.com/cherry-6lossom/6lossom/wiki/Term7-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|
+|Term1|Term2|Term3|Term4|Term5|Term6|Term7|Term8|Term9|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|[23.03.12.](https://github.com/cherry-6lossom/6lossom/wiki/Term1-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[23.03.15.](https://github.com/cherry-6lossom/6lossom/wiki/Term2-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[23.03.18.](https://github.com/cherry-6lossom/6lossom/wiki/Term3-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[23.03.21.](https://github.com/cherry-6lossom/6lossom/wiki/Term4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[23.03.24.](https://github.com/cherry-6lossom/6lossom/wiki/Term5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[23.03.27.](https://github.com/cherry-6lossom/6lossom/wiki/Term6-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[23.04.12.](https://github.com/cherry-6lossom/6lossom/wiki/Term7-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[23.04.19.]()|[23.04.26.]()|
