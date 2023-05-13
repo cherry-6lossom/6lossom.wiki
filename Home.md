@@ -27,10 +27,19 @@ Wiki에서는 그라운드 룰 및 스프린트 과정을 기록합니다.
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |||||||1|
 |2|3|4|[5](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-05%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[6](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-06%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[7](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-07%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|8|
-|9|[10](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-10%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[11](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[12](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-12%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[13](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-13%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|14|15|
-|16|17|18|19|20|21|22|
-|23|24|25|26|27|28|29|
+|9|[10](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-10%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[11](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[12](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-12%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[13](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-13%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[14](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|15|
+|16|[17](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-17%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[18](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-18%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[19](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-19%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[20](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-20%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[21](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-21%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|22|
+|23|[24](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-24%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[25](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-25%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[26](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-26%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[27](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[28](https://github.com/cherry-6lossom/6lossom/wiki/23%EB%85%84-04%EC%9B%94-28%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|29|
 |30|||||||
+
+### 5월
+|일|월|화|수|목|금|토|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+||1|2|3|4|5|6|
+|7|8|9|10|11|12|13|
+|14|15|16|17|18|19|20|
+|21|22|23|24|25|26|27|
+|28|29|30|31||||
     
 ## 정기 스프린트 회의
 |Term1|Term2|Term3|Term4|Term5|Term6|
